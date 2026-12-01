@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://clhxehlhk1l4d" path="res://assets/glass-bowl-tilemap.png" id="2_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://5ie6vua3s77q" path="res://scenes/pet.tscn" id="3_tefeu"]
 [ext_resource type="PackedScene" uid="uid://cqgl8e85xnoos" path="res://scenes/world-border.tscn" id="4_o6xl0"]
+[ext_resource type="PackedScene" uid="uid://cc1fsjdvjmuqq" path="res://scenes/stat_bars.tscn" id="5_tbgi4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h2yge"]
 texture = ExtResource("2_tbgi4")
@@ -41,3 +42,5 @@ tile_set = SubResource("TileSet_h08rg")
 position = Vector2(127, 152)
 
 [node name="WorldBorder" parent="." unique_id=1077820582 instance=ExtResource("4_o6xl0")]
+
+[node name="StatBars" parent="." unique_id=1931509603 instance=ExtResource("5_tbgi4")]

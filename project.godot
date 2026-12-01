@@ -15,6 +15,10 @@ run/main_scene="uid://dbj6ckp8dcgpf"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://assets/icon.svg"
 
+[autoload]
+
+PetStats="*uid://cjg2ravby8qht"
+
 [display]
 
 window/size/viewport_width=320

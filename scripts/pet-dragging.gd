@@ -5,10 +5,8 @@ var dragger
 var joint
 
 func _input_event(_Viewport, event, _shape_idx):
-	print("input")
 	if event is InputEventMouseButton:
 		if event.is_pressed() and event.button_index == MOUSE_BUTTON_LEFT:
-			print("dargging")
 			dragging = true
 			createDragger()
 			dragger.move_and_collide(get_global_mouse_position())
@@ -22,7 +20,6 @@ func _input(event):
 		if !event.is_pressed() and dragging and event.button_index == MOUSE_BUTTON_LEFT:
 			dragging = false
 			dragger.queue_free()
-			print("deleted")
 			
 func createDragger():
 	dragger = StaticBody2D.new()

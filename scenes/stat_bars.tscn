@@ -1,0 +1,404 @@
+[gd_scene format=3 uid="uid://cc1fsjdvjmuqq"]
+
+[ext_resource type="Script" uid="uid://bk75bi726n3b3" path="res://scripts/stat_bars_controller.gd" id="1_nymjf"]
+
+[sub_resource type="Theme" id="Theme_jyhfs"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_h08rg"]
+font_size = 4
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_nymjf"]
+font_size = 4
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[node name="StatBars" type="CanvasLayer" unique_id=1931509603 node_paths=PackedStringArray("hungerBar", "healthBar", "cleanlynessBar", "funBar", "sleepBar")]
+script = ExtResource("1_nymjf")
+hungerBar = NodePath("HungerBar")
+healthBar = NodePath("HealthBar")
+cleanlynessBar = NodePath("CleanlynessBar")
+funBar = NodePath("FunBar")
+sleepBar = NodePath("SleepBar")
+
+[node name="HungerBar" type="ProgressBar" parent="." unique_id=724227303]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 90.0
+offset_bottom = 17.5
+tooltip_text = "Hunger"
+theme = SubResource("Theme_jyhfs")
+step = 1.0
+value = 100.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="HungerBar" unique_id=1963017839]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Hunger"
+label_settings = SubResource("LabelSettings_h08rg")
+horizontal_alignment = 1
+
+[node name="DebugAdd" type="Button" parent="HungerBar" unique_id=2123895161]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -3.75
+offset_right = 13.0
+offset_bottom = 4.25
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="HungerBar/DebugAdd" unique_id=529455350]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Add"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugSub" type="Button" parent="HungerBar" unique_id=1080289626]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -3.5
+offset_right = 26.0
+offset_bottom = 4.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="HungerBar/DebugSub" unique_id=923701]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sub"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1725154871]
+offset_left = 10.0
+offset_top = 20.0
+offset_right = 90.0
+offset_bottom = 27.5
+tooltip_text = "Hunger"
+theme = SubResource("Theme_jyhfs")
+step = 1.0
+value = 100.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="HealthBar" unique_id=863816761]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Health"
+label_settings = SubResource("LabelSettings_h08rg")
+horizontal_alignment = 1
+
+[node name="DebugAdd" type="Button" parent="HealthBar" unique_id=1088331763]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -3.75
+offset_right = 13.0
+offset_bottom = 4.25
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="HealthBar/DebugAdd" unique_id=1243296681]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Add"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugSub" type="Button" parent="HealthBar" unique_id=1592757071]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -3.5
+offset_right = 26.0
+offset_bottom = 4.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="HealthBar/DebugSub" unique_id=175541775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sub"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CleanlynessBar" type="ProgressBar" parent="." unique_id=1405450286]
+offset_left = 10.0
+offset_top = 30.0
+offset_right = 90.0
+offset_bottom = 37.5
+tooltip_text = "Hunger"
+theme = SubResource("Theme_jyhfs")
+step = 1.0
+value = 100.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="CleanlynessBar" unique_id=1454745971]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Cleanlyness"
+label_settings = SubResource("LabelSettings_h08rg")
+horizontal_alignment = 1
+
+[node name="DebugAdd" type="Button" parent="CleanlynessBar" unique_id=1370922278]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -3.75
+offset_right = 13.0
+offset_bottom = 4.25
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CleanlynessBar/DebugAdd" unique_id=1980365238]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Add"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugSub" type="Button" parent="CleanlynessBar" unique_id=1688945814]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -3.5
+offset_right = 26.0
+offset_bottom = 4.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CleanlynessBar/DebugSub" unique_id=827093239]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sub"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FunBar" type="ProgressBar" parent="." unique_id=1922575231]
+offset_left = 10.0
+offset_top = 40.0
+offset_right = 90.0
+offset_bottom = 47.5
+tooltip_text = "Hunger"
+theme = SubResource("Theme_jyhfs")
+step = 1.0
+value = 100.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="FunBar" unique_id=1037222930]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Fun"
+label_settings = SubResource("LabelSettings_h08rg")
+horizontal_alignment = 1
+
+[node name="DebugAdd" type="Button" parent="FunBar" unique_id=750133600]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -3.75
+offset_right = 13.0
+offset_bottom = 4.25
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="FunBar/DebugAdd" unique_id=1222966576]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Add"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugSub" type="Button" parent="FunBar" unique_id=899214511]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -3.5
+offset_right = 26.0
+offset_bottom = 4.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="FunBar/DebugSub" unique_id=586985118]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sub"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SleepBar" type="ProgressBar" parent="." unique_id=1040924758]
+offset_left = 10.0
+offset_top = 50.0
+offset_right = 90.0
+offset_bottom = 57.5
+tooltip_text = "Hunger"
+theme = SubResource("Theme_jyhfs")
+step = 1.0
+value = 100.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="SleepBar" unique_id=1255579643]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sleep"
+label_settings = SubResource("LabelSettings_h08rg")
+horizontal_alignment = 1
+
+[node name="DebugAdd" type="Button" parent="SleepBar" unique_id=373635043]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -3.75
+offset_right = 13.0
+offset_bottom = 4.25
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="SleepBar/DebugAdd" unique_id=1715016784]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Add"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DebugSub" type="Button" parent="SleepBar" unique_id=1238200564]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 14.0
+offset_top = -3.5
+offset_right = 26.0
+offset_bottom = 4.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="SleepBar/DebugSub" unique_id=1983620578]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sub"
+label_settings = SubResource("LabelSettings_nymjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="HungerBar/DebugAdd" to="." method="_on_hunger_debug_add_button_down"]
+[connection signal="button_down" from="HungerBar/DebugSub" to="." method="_on_hunger_debug_sub_button_down"]
+[connection signal="button_down" from="HealthBar/DebugAdd" to="." method="_on_health_debug_add_button_down"]
+[connection signal="button_down" from="HealthBar/DebugSub" to="." method="_on_health_debug_sub_button_down"]
+[connection signal="button_down" from="CleanlynessBar/DebugAdd" to="." method="_on_cleanlyness_debug_add_button_down"]
+[connection signal="button_down" from="CleanlynessBar/DebugSub" to="." method="_on_cleanlyness_debug_sub_button_down"]
+[connection signal="button_down" from="FunBar/DebugAdd" to="." method="_on_fun_debug_add_button_down"]
+[connection signal="button_down" from="FunBar/DebugSub" to="." method="_on_fun_debug_sub_button_down"]
+[connection signal="button_down" from="SleepBar/DebugAdd" to="." method="_on_sleep_debug_add_button_down"]
+[connection signal="button_down" from="SleepBar/DebugSub" to="." method="_on_sleep_debug_sub_button_down"]
