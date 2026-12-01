@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://5ie6vua3s77q"]
+
+[ext_resource type="Script" uid="uid://bhbtydmtmyjt7" path="res://scripts/pet-dragging.gd" id="1_8wqpi"]
+[ext_resource type="Texture2D" uid="uid://dgb0hha3ha8vv" path="res://assets/cute-manticore-mouse-hamster.png" id="2_qd1if"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
+size = Vector2(33, 30)
+
+[node name="Pet" type="RigidBody2D" unique_id=655544589]
+input_pickable = true
+script = ExtResource("1_8wqpi")
+
+[node name="CuteManticoreMouseHamster" type="Sprite2D" parent="." unique_id=202013321]
+scale = Vector2(0.035, 0.035)
+texture = ExtResource("2_qd1if")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1161907623]
+position = Vector2(0.5, 1)
+shape = SubResource("RectangleShape2D_h08rg")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dsjm0bns4kcsw"]
+
+[ext_resource type="Texture2D" uid="uid://bqu3lobkvfj5b" path="res://assets/background.png" id="1_oabld"]
+
+[node name="Background" type="CanvasLayer" unique_id=1665542034]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1044638374]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_oabld")
+expand_mode = 1
+stretch_mode = 4
