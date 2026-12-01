@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://5ie6vua3s77q" path="res://scenes/pet.tscn" id="3_tefeu"]
 [ext_resource type="PackedScene" uid="uid://cqgl8e85xnoos" path="res://scenes/world-border.tscn" id="4_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://cc1fsjdvjmuqq" path="res://scenes/stat_bars.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://def5xmqshtvpc" path="res://scenes/debug_menu.tscn" id="6_tefeu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h2yge"]
 texture = ExtResource("2_tbgi4")
@@ -44,3 +45,5 @@ position = Vector2(127, 152)
 [node name="WorldBorder" parent="." unique_id=1077820582 instance=ExtResource("4_o6xl0")]
 
 [node name="StatBars" parent="." unique_id=1931509603 instance=ExtResource("5_tbgi4")]
+
+[node name="DebugMenu" parent="." unique_id=2007024435 instance=ExtResource("6_tefeu")]
