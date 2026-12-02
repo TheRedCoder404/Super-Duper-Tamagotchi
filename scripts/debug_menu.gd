@@ -9,6 +9,8 @@ extends CanvasLayer
 @export var sicknessStateLabel: Label
 
 func _ready() -> void:
+	debugWindow.visible = false
+	
 	PetStats.funStateChanged.connect(_on_fun_state_changed)
 	PetStats.sleepStateChanged.connect(_on_sleep_state_changed)
 	PetStats.dirtyStateChanged.connect(_on_dirty_state_changed)
