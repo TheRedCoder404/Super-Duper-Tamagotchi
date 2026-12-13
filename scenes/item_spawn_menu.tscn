@@ -1,0 +1,71 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/item_spawn_menu.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://c2rjub5ck02p3" path="res://scenes/dropped_item.tscn" id="2_item"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.72156864)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.3, 0.3, 0.3, 0.8)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed"]
+content_margin_left = 1.0
+content_margin_top = 2.0
+content_margin_right = 1.0
+content_margin_bottom = 0.0
+bg_color = Color(0.05, 0.05, 0.05, 0.85)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_focus"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tooltip"]
+content_margin_left = 2.0
+content_margin_top = 1.0
+content_margin_right = 2.0
+content_margin_bottom = 1.0
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.9)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="Theme" id="Theme_buttons"]
+Button/styles/focus = SubResource("StyleBoxEmpty_focus")
+Button/styles/hover = SubResource("StyleBoxFlat_hover")
+Button/styles/normal = SubResource("StyleBoxFlat_normal")
+Button/styles/pressed = SubResource("StyleBoxFlat_pressed")
+TooltipLabel/font_sizes/font_size = 6
+TooltipPanel/styles/panel = SubResource("StyleBoxFlat_tooltip")
+
+[node name="ItemSpawnMenu" type="CanvasLayer"]
+script = ExtResource("1_script")
+dropped_item_scene = ExtResource("2_item")
+
+[node name="ButtonRow" type="HBoxContainer" parent="."]
+offset_left = 124.0
+offset_top = 5.0
+offset_right = 124.0
+offset_bottom = 21.0
+mouse_filter = 2
+theme = SubResource("Theme_buttons")
+theme_override_constants/separation = 2

@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
 size = Vector2(33, 30)
 
-[node name="Pet" type="RigidBody2D" unique_id=655544589]
+[node name="Pet" type="RigidBody2D" unique_id=655544589 groups=["pet"]]
 input_pickable = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1161907623]

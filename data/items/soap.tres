@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HygieneItem" format=3 uid="uid://ydx7wf10kw6i"]
+
+[ext_resource type="Texture2D" path="res://assets/items/soap.svg" id="1_4t5t3"]
+[ext_resource type="Script" path="res://scripts/items/hygiene_item.gd" id="1_mp8mm"]
+[ext_resource type="PackedScene" path="res://scenes/sparkle_effect.tscn" id="3_effect"]
+
+[resource]
+script = ExtResource("1_mp8mm")
+id = "soap"
+display_name = "Soap"
+icon = ExtResource("1_4t5t3")
+use_effect = ExtResource("3_effect")
+cleanliness_change = 35

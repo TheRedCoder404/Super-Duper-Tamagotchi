@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/particle_effect.gd" id="1_effect"]
+[ext_resource type="Texture2D" path="res://assets/items/heart.svg" id="2_heart"]
+
+[sub_resource type="Gradient" id="Gradient_fade"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="HeartEffect" type="CPUParticles2D"]
+z_index = 10
+emitting = false
+amount = 4
+texture = ExtResource("2_heart")
+lifetime = 0.9
+one_shot = true
+explosiveness = 0.8
+emission_shape = 1
+emission_sphere_radius = 6.0
+direction = Vector2(0, -1)
+spread = 30.0
+gravity = Vector2(0, -20)
+initial_velocity_min = 15.0
+initial_velocity_max = 25.0
+color_ramp = SubResource("Gradient_fade")
+script = ExtResource("1_effect")
