@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://def5xmqshtvpc"]
+
+[ext_resource type="Script" uid="uid://bsehg0mmj8jb8" path="res://scripts/debug_menu.gd" id="1_rta6x"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2tvh7"]
+font_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rta6x"]
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.72156864)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.1254902, 0.1254902, 0.1254902, 0.72156864)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="LabelSettings" id="LabelSettings_sq3ct"]
+font_size = 4
+
+[node name="DebugMenu" type="CanvasLayer" unique_id=2007024435 node_paths=PackedStringArray("debugWindow", "funStateLabel", "sleepStateLabel", "dirtyStateLabel", "hungerStateLabel", "sicknessStateLabel")]
+offset = Vector2(-5, 5)
+transform = Transform2D(1, 0, 0, 1, -5, 5)
+script = ExtResource("1_rta6x")
+debugWindow = NodePath("VBoxContainer/PanelContainer")
+funStateLabel = NodePath("VBoxContainer/PanelContainer/HBoxContainer/StateVBox/FunState")
+sleepStateLabel = NodePath("VBoxContainer/PanelContainer/HBoxContainer/StateVBox/SleepState")
+dirtyStateLabel = NodePath("VBoxContainer/PanelContainer/HBoxContainer/StateVBox/DirtyState")
+hungerStateLabel = NodePath("VBoxContainer/PanelContainer/HBoxContainer/StateVBox/HungerState")
+sicknessStateLabel = NodePath("VBoxContainer/PanelContainer/HBoxContainer/StateVBox/SicknessState")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1050655292]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -47.0
+offset_bottom = 47.0
+grow_horizontal = 0
+theme_override_constants/separation = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1691787230]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button" unique_id=1165978342]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Debug"
+label_settings = SubResource("LabelSettings_2tvh7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=66342875]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rta6x")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/PanelContainer" unique_id=2080449828]
+layout_mode = 2
+
+[node name="LabelsVBox" type="VBoxContainer" parent="VBoxContainer/PanelContainer/HBoxContainer" unique_id=108647697]
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="FunState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/LabelsVBox" unique_id=268653201]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Fun State:"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="SleepState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/LabelsVBox" unique_id=318229379]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Sleep State:"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="DirtyState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/LabelsVBox" unique_id=1386372896]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Dirty State:"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="HungerState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/LabelsVBox" unique_id=1544030259]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Hunger State:"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="SicknessState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/LabelsVBox" unique_id=1815621451]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Sickness State:"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="StateVBox" type="VBoxContainer" parent="VBoxContainer/PanelContainer/HBoxContainer" unique_id=804489665]
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="FunState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/StateVBox" unique_id=913557011]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "State"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="SleepState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/StateVBox" unique_id=1904912774]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "State"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="DirtyState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/StateVBox" unique_id=242694724]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "State"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="HungerState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/StateVBox" unique_id=1701667385]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "State"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[node name="SicknessState" type="Label" parent="VBoxContainer/PanelContainer/HBoxContainer/StateVBox" unique_id=1443459440]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "State"
+label_settings = SubResource("LabelSettings_sq3ct")
+
+[connection signal="button_down" from="VBoxContainer/Button" to="." method="_on_debug_button_down"]
