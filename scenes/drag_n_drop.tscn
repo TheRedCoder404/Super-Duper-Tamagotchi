@@ -2,6 +2,5 @@
 
 [ext_resource type="Script" uid="uid://d0lud86m8mknj" path="res://scripts/drag_n_drop.gd" id="1_2mngg"]
 
-[node name="DragNDrop" type="Node" unique_id=991270705 node_paths=PackedStringArray("parent")]
+[node name="DragNDrop" type="Node" unique_id=991270705]
 script = ExtResource("1_2mngg")
-parent = NodePath("")
