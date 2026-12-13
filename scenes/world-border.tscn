@@ -1,20 +1,25 @@
 [gd_scene format=3 uid="uid://cqgl8e85xnoos"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_c0txo"]
-distance = 106.0
 
 [node name="WorldBorder" type="Node" unique_id=1077820582]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1643362627]
-position = Vector2(-85, 0)
+position = Vector2(18, 0)
 rotation = 1.5707964
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=690739304]
 shape = SubResource("WorldBoundaryShape2D_c0txo")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=577942726]
-position = Vector2(405, 0)
+position = Vector2(305, 0)
 rotation = -1.5707964
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1373835709]
+shape = SubResource("WorldBoundaryShape2D_c0txo")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1456350152]
+position = Vector2(0, 177)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1299668357]
 shape = SubResource("WorldBoundaryShape2D_c0txo")
