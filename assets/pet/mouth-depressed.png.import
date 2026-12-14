@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dgb0hha3ha8vv"
-path="res://.godot/imported/cute-manticore-mouse-hamster.png-ae373fa94f562f492a28ccd454b38734.ctex"
+uid="uid://dj5o4y2fecom7"
+path="res://.godot/imported/mouth-depressed.png-59be536f02a9713c6d00e04c17bab9b2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cute-manticore-mouse-hamster.png"
-dest_files=["res://.godot/imported/cute-manticore-mouse-hamster.png-ae373fa94f562f492a28ccd454b38734.ctex"]
+source_file="res://assets/pet/mouth-depressed.png"
+dest_files=["res://.godot/imported/mouth-depressed.png-59be536f02a9713c6d00e04c17bab9b2.ctex"]
 
 [params]
 
