@@ -75,11 +75,24 @@ signal sicknessStateChanged(to: SicknessState)
 signal petDied()
 
 func _ready() -> void:
-	setFunState()
-	setSleepState()
-	setHungerState()
-	setHealthState()
-	setDirtyState()
+	if SavesData.hasData():
+		var data = SavesData.loadData()
+		
+		print("Loading: Health: ", data.healthStat)
+		setFun(data.funStat)
+		setSleep(data.sleepStat)
+		setHunger(data.hungerStat)
+		setHealth(data.healthStat)
+		setCleanlyness(data.cleanlynessStat)
+		
+		setSicknessState(data.sicknessState)
+	
+	else :
+		setFunState()
+		setSleepState()
+		setHungerState()
+		setHealthState()
+		setDirtyState()
 
 func getFun() -> float:
 	return fun
@@ -196,10 +209,10 @@ func updateSicknessState():
 	if chance >= randVal:
 		match sicknessState:
 			SicknessState.HEALTHY:
-				sicknessState = SicknessState.SICK
+				setSicknessState(SicknessState.SICK)
 			
 			SicknessState.SICK:
-				sicknessState = SicknessState.DEATHLY_SICK
+				setSicknessState(SicknessState.DEATHLY_SICK)
 	
 	if chance >= 0:
 		return
@@ -208,10 +221,10 @@ func updateSicknessState():
 	if chance >= randVal:
 		match sicknessState:
 			SicknessState.SICK:
-				sicknessState = SicknessState.HEALTHY
+				setSicknessState(SicknessState.HEALTHY)
 			
 			SicknessState.DEATHLY_SICK:
-				sicknessState = SicknessState.SICK
+				setSicknessState(SicknessState.SICK)
 
 func updateOnSicknessStat() -> void:
 	match sicknessState:
@@ -280,8 +293,13 @@ func setHealthState() -> void:
 	healthState = HealthState[HealthState.keys()[enumVal]]
 	healthStateChanged.emit(healthState)
 
+func setSicknessState(state: SicknessState) -> void:
+	sicknessState = state
+	sicknessStateChanged.emit(sicknessState)
+
 func setDeath() -> void:
 	print("Yo dieded...")
+	SavesData.saveData()
 	petDied.emit()
 	get_tree().paused = true
 

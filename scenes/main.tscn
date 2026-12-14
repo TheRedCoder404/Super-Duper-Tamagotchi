@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://dbj6ckp8dcgpf"]
 
+[ext_resource type="Script" uid="uid://c6ked1pewupaq" path="res://scenes/main.gd" id="1_85g3d"]
 [ext_resource type="PackedScene" uid="uid://dsjm0bns4kcsw" path="res://scenes/background.tscn" id="1_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://clhxehlhk1l4d" path="res://assets/glass-bowl-tilemap.png" id="2_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://5ie6vua3s77q" path="res://scenes/pet.tscn" id="3_tefeu"]
@@ -87,6 +88,7 @@ terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/0 = SubResource("TileSetAtlasSource_h2yge")
 
 [node name="Level" type="Node" unique_id=1193116706]
+script = ExtResource("1_85g3d")
 
 [node name="Background" parent="." unique_id=1665542034 instance=ExtResource("1_jyhfs")]
 
@@ -109,3 +111,5 @@ position = Vector2(127, 152)
 [node name="DeathScreen" parent="." unique_id=210333557 instance=ExtResource("8_tipki")]
 offset = Vector2(75, 20)
 transform = Transform2D(1, 0, 0, 1, 75, 20)
+
+[connection signal="allReady" from="." to="DeathScreen" method="_on_level_all_ready"]
