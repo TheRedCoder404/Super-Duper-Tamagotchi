@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cqgl8e85xnoos" path="res://scenes/world-border.tscn" id="4_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://cc1fsjdvjmuqq" path="res://scenes/stat_bars.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://def5xmqshtvpc" path="res://scenes/debug_menu.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://c56awr24bht04" path="res://scenes/death_screen.tscn" id="8_tipki"]
 [ext_resource type="PackedScene" path="res://scenes/item_spawn_menu.tscn" id="15_spawn_menu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h2yge"]
@@ -104,3 +105,7 @@ position = Vector2(127, 152)
 [node name="DebugMenu" parent="." unique_id=2007024435 instance=ExtResource("6_tefeu")]
 
 [node name="ItemSpawnMenu" parent="." unique_id=1421318195 instance=ExtResource("15_spawn_menu")]
+
+[node name="DeathScreen" parent="." unique_id=210333557 instance=ExtResource("8_tipki")]
+offset = Vector2(75, 20)
+transform = Transform2D(1, 0, 0, 1, 75, 20)

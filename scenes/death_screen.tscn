@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c56awr24bht04"]
+
+[ext_resource type="Texture2D" uid="uid://dum4dtln77b7o" path="res://assets/death-screen.png" id="1_dwo6e"]
+[ext_resource type="Script" uid="uid://dkmp1ub2vapyq" path="res://scripts/death_screen.gd" id="1_mqh5l"]
+[ext_resource type="FontFile" uid="uid://c8uda8o8f1h3m" path="res://assets/fonts/KiwiSoda.ttf" id="2_mqh5l"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_itto5"]
+font = ExtResource("2_mqh5l")
+font_size = 8
+font_color = Color(0.8601068, 0.57395995, 0.3486606, 1)
+
+[node name="DeathScreen" type="CanvasLayer" unique_id=210333557]
+process_mode = 2
+script = ExtResource("1_mqh5l")
+
+[node name="DeathScreen" type="TextureRect" parent="." unique_id=2088110966]
+offset_right = 172.0
+offset_bottom = 139.0
+texture = ExtResource("1_dwo6e")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DeathScreen" unique_id=1440114252]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.0
+offset_top = 8.360001
+offset_right = 26.0
+offset_bottom = 28.360023
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RestartButton" type="Button" parent="DeathScreen/VBoxContainer" unique_id=1714576635]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_mqh5l")
+theme_override_font_sizes/font_size = 9
+
+[node name="Label" type="Label" parent="DeathScreen/VBoxContainer/RestartButton" unique_id=1666814819]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Restart"
+label_settings = SubResource("LabelSettings_itto5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuitButton" type="Button" parent="DeathScreen/VBoxContainer" unique_id=695390451]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_mqh5l")
+theme_override_font_sizes/font_size = 9
+
+[node name="Label" type="Label" parent="DeathScreen/VBoxContainer/QuitButton" unique_id=1718622632]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit"
+label_settings = SubResource("LabelSettings_itto5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="DeathScreen/VBoxContainer/RestartButton" to="." method="_on_restart_button_button_down"]
+[connection signal="button_down" from="DeathScreen/VBoxContainer/QuitButton" to="." method="_on_quit_button_button_down"]

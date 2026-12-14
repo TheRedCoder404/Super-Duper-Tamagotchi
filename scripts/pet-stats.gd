@@ -7,11 +7,11 @@ enum HungerState {OVERSTUFFED, WELL_NOURISHED, NOURISHED, HUNGRY, FAMISHED, STAR
 enum SicknessState {HEALTHY, SICK, DEATHLY_SICK}
 enum HealthState {ALIVE, HURT, INJURED, SEVERELY_INJURED, DEAD}
 
-var fun: float = 100
-var sleep: float = 100
-var hunger: float = 100
-var health: float = 100
-var cleanlyness: float = 100
+var fun: float = 80
+var sleep: float = 80
+var hunger: float = 80
+var health: float = 80
+var cleanlyness: float = 80
 
 var funStateValues: Dictionary[FunState, int] = {
 	FunState.EXCITED: 90,
@@ -72,6 +72,7 @@ signal dirtyStateChanged(to: DirtyState)
 signal hungerStateChanged(to: HungerState)
 signal healthStateChanged(to: HungerState)
 signal sicknessStateChanged(to: SicknessState)
+signal petDied()
 
 func _ready() -> void:
 	setFunState()
@@ -281,3 +282,12 @@ func setHealthState() -> void:
 
 func setDeath() -> void:
 	print("Yo dieded...")
+	petDied.emit()
+	get_tree().paused = true
+
+func setDefaultStats():
+	fun = 80
+	sleep = 80
+	hunger = 80
+	health = 80
+	cleanlyness = 80
