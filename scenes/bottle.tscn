@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c71m0vvtylej3"]
+
+[ext_resource type="Texture2D" path="res://assets/bottle.png" id="1_724mw"]
+[ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="2_qr18b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
+size = Vector2(6, 16)
+
+[node name="Bottle" type="RigidBody2D" unique_id=1623865959]
+
+[node name="Bottle" type="Sprite2D" parent="." unique_id=2068763813]
+texture = ExtResource("1_724mw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1361486894]
+shape = SubResource("RectangleShape2D_h08rg")
+
+[node name="DragNDrop" parent="." unique_id=991270705 node_paths=PackedStringArray("draggable") instance=ExtResource("2_qr18b")]
+joint_softness = 3.4
+joint_bias = 0.35
+draggable = NodePath("..")
