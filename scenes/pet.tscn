@@ -2,7 +2,18 @@
 
 [ext_resource type="Script" uid="uid://d0axwcyvridx8" path="res://scripts/pet.gd" id="1_qd1if"]
 [ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="2_8wqpi"]
-[ext_resource type="Texture2D" uid="uid://dgb0hha3ha8vv" path="res://assets/cute-manticore-mouse-hamster.png" id="2_qd1if"]
+[ext_resource type="Texture2D" uid="uid://b64afiggs8tc1" path="res://assets/pet/body-base.png" id="3_body"]
+[ext_resource type="Script" uid="uid://c501sg5gbjrsj" path="res://scripts/pet_face.gd" id="4_face"]
+[ext_resource type="Texture2D" uid="uid://damwsa4i7m7x4" path="res://assets/pet/eyes-normal.png" id="5_eyes"]
+[ext_resource type="Texture2D" uid="uid://motp8bfrueyd" path="res://assets/pet/mouth-happy.png" id="6_mouth"]
+[ext_resource type="Shader" path="res://shaders/saturation.gdshader" id="7_shader"]
+[ext_resource type="Script" path="res://scripts/pet_colors.gd" id="8_colors"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_saturation"]
+resource_local_to_scene = true
+shader = ExtResource("7_shader")
+shader_parameter/saturation = 1.0
+shader_parameter/tint_color = Color(1, 1, 1, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
 size = Vector2(33, 30)
@@ -19,9 +30,28 @@ funReduction = 0.02
 position = Vector2(0.5, 1)
 shape = SubResource("RectangleShape2D_h08rg")
 
-[node name="CuteManticoreMouseHamster" type="Sprite2D" parent="." unique_id=202013321]
+[node name="Body" type="Sprite2D" parent="." unique_id=202013321]
+material = SubResource("ShaderMaterial_saturation")
 scale = Vector2(0.035, 0.035)
-texture = ExtResource("2_qd1if")
+texture = ExtResource("3_body")
+script = ExtResource("8_colors")
+
+[node name="Face" type="Node2D" parent="Body" unique_id=1212621027]
+use_parent_material = true
+position = Vector2(-195, -77)
+scale = Vector2(0.46, 0.46)
+script = ExtResource("4_face")
+
+[node name="Eyes" type="Sprite2D" parent="Body/Face" unique_id=1125961768]
+use_parent_material = true
+position = Vector2(-10.869577, 43.167694)
+scale = Vector2(-0.86179787, 0.8103375)
+texture = ExtResource("5_eyes")
+
+[node name="Mouth" type="Sprite2D" parent="Body/Face" unique_id=1506653907]
+use_parent_material = true
+position = Vector2(-10.8695755, 291.6149)
+texture = ExtResource("6_mouth")
 
 [node name="DragNDrop" parent="." unique_id=991270705 node_paths=PackedStringArray("draggable") instance=ExtResource("2_8wqpi")]
 joint_softness = 2.3
