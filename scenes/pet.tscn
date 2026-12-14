@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://5ie6vua3s77q"]
 
+[ext_resource type="Script" uid="uid://d0axwcyvridx8" path="res://scripts/pet.gd" id="1_qd1if"]
 [ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="2_8wqpi"]
 [ext_resource type="Texture2D" uid="uid://dgb0hha3ha8vv" path="res://assets/cute-manticore-mouse-hamster.png" id="2_qd1if"]
 
@@ -8,6 +9,11 @@ size = Vector2(33, 30)
 
 [node name="Pet" type="RigidBody2D" unique_id=655544589 groups=["pet"]]
 input_pickable = true
+script = ExtResource("1_qd1if")
+hungerReduction = 0.05
+sleepReduction = 0.02
+cleanlynessReduction = 0.01
+funReduction = 0.02
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1161907623]
 position = Vector2(0.5, 1)
@@ -21,3 +27,8 @@ texture = ExtResource("2_qd1if")
 joint_softness = 2.3
 joint_bias = 0.15
 draggable = NodePath("..")
+
+[node name="StatTimer" type="Timer" parent="." unique_id=864230512]
+autostart = true
+
+[connection signal="timeout" from="StatTimer" to="." method="_on_stat_timer_timeout"]
