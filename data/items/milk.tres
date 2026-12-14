@@ -1,14 +1,14 @@
-[gd_resource type="Resource" script_class="FoodItem" format=3]
+[gd_resource type="Resource" script_class="FoodItem" format=3 uid="uid://bhobc5g7a6x18"]
 
-[ext_resource type="Script" path="res://scripts/items/food_item.gd" id="1_script"]
-[ext_resource type="Texture2D" path="res://assets/bottle.png" id="2_icon"]
+[ext_resource type="Texture2D" uid="uid://db54cjieyqb8n" path="res://assets/items/bottle.png" id="1_ekmji"]
+[ext_resource type="Script" uid="uid://b2qfec5hxf2he" path="res://scripts/items/food_item.gd" id="1_script"]
 [ext_resource type="PackedScene" path="res://scenes/sparkle_effect.tscn" id="3_effect"]
 
 [resource]
 script = ExtResource("1_script")
 id = "milk"
 display_name = "Milk"
-icon = ExtResource("2_icon")
+icon = ExtResource("1_ekmji")
 use_effect = ExtResource("3_effect")
 hunger_change = 5
 sleep_change = 30
