@@ -2,12 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="2_8wqpi"]
 [ext_resource type="Texture2D" uid="uid://dgb0hha3ha8vv" path="res://assets/cute-manticore-mouse-hamster.png" id="2_qd1if"]
+[ext_resource type="Script" path="res://scripts/pet_movement.gd" id="3_move"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
 size = Vector2(33, 30)
 
 [node name="Pet" type="RigidBody2D" unique_id=655544589]
 input_pickable = true
+script = ExtResource("3_move")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1161907623]
 position = Vector2(0.5, 1)
