@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ToyItem" format=3 uid="uid://c48d2hqsryjir"]
+
+[ext_resource type="Script" path="res://scripts/items/toy_item.gd" id="1_gdc0v"]
+[ext_resource type="Texture2D" path="res://assets/items/ball.svg" id="1_u2pmk"]
+[ext_resource type="PackedScene" path="res://scenes/heart_effect.tscn" id="2_heart"]
+
+[resource]
+script = ExtResource("1_gdc0v")
+id = "ball"
+display_name = "Ball"
+icon = ExtResource("1_u2pmk")
+fun_change = 5
+use_effect = ExtResource("2_heart")

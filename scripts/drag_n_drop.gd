@@ -40,3 +40,8 @@ func createDragger():
 	dragger.add_child(joint)
 	joint.node_a = dragger.get_path()
 	joint.node_b = draggable.get_path()
+
+# If item gets consumed, remove the helper body
+func _exit_tree() -> void:
+	if is_instance_valid(dragger):
+		dragger.queue_free()

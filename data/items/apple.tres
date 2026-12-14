@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FoodItem" format=3 uid="uid://43hu1rmu5t34"]
+
+[ext_resource type="Texture2D" path="res://assets/items/apple.svg" id="1_j163c"]
+[ext_resource type="Script" uid="uid://b2qfec5hxf2he" path="res://scripts/items/food_item.gd" id="2_hwi2a"]
+[ext_resource type="PackedScene" path="res://scenes/sparkle_effect.tscn" id="3_effect"]
+
+[resource]
+script = ExtResource("2_hwi2a")
+id = "apple"
+display_name = "Apple"
+icon = ExtResource("1_j163c")
+use_effect = ExtResource("3_effect")
+hunger_change = 25

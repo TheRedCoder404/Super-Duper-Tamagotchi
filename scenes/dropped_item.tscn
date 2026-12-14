@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c2rjub5ck02p3"]
+
+[ext_resource type="Script" path="res://scripts/items/dropped_item.gd" id="1_u41rd"]
+[ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="3_drag"]
+[ext_resource type="AudioStream" path="res://assets/sounds/consume.wav" id="4_sound"]
+
+[node name="DroppedItem" type="RigidBody2D" unique_id=1675545297]
+input_pickable = true
+contact_monitor = true
+max_contacts_reported = 4
+script = ExtResource("1_u41rd")
+consume_sound = ExtResource("4_sound")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1187379612]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1516657826]
+
+[node name="DragNDrop" parent="." node_paths=PackedStringArray("draggable") instance=ExtResource("3_drag")]
+draggable = NodePath("..")

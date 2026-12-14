@@ -25,14 +25,12 @@ func _ready() -> void:
 
 func _on_fun_state_changed(to: PetStats.FunState):
 	funStateLabel.text = PetStats.FunState.keys()[to]
-	print("Change Fun State to: " + PetStats.FunState.keys()[to])
 
 func _on_sleep_state_changed(to: PetStats.SleepState):
 	sleepStateLabel.text = PetStats.SleepState.keys()[to]
 
 func _on_dirty_state_changed(to: PetStats.DirtyState):
 	dirtyStateLabel.text = PetStats.DirtyState.keys()[to]
-	print("Change Dirty State to: " + PetStats.DirtyState.keys()[to])
 
 func _on_hunger_state_changed(to: PetStats.HungerState):
 	hungerStateLabel.text = PetStats.HungerState.keys()[to]
