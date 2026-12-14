@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://d0axwcyvridx8" path="res://scripts/pet.gd" id="1_qd1if"]
 [ext_resource type="PackedScene" uid="uid://doabnumdok2qf" path="res://scenes/drag_n_drop.tscn" id="2_8wqpi"]
 [ext_resource type="Texture2D" uid="uid://dgb0hha3ha8vv" path="res://assets/cute-manticore-mouse-hamster.png" id="2_qd1if"]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h08rg"]
 size = Vector2(33, 30)
 
