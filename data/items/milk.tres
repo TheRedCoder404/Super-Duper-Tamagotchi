@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="FoodItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/items/food_item.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/bottle.png" id="2_icon"]
+[ext_resource type="PackedScene" path="res://scenes/sparkle_effect.tscn" id="3_effect"]
+
+[resource]
+script = ExtResource("1_script")
+id = "milk"
+display_name = "Milk"
+icon = ExtResource("2_icon")
+use_effect = ExtResource("3_effect")
+hunger_change = 5
+sleep_change = 30

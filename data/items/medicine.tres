@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MedicineItem" format=3 uid="uid://plh8vgpptby2"]
+
+[ext_resource type="Texture2D" path="res://assets/items/medicine.svg" id="1_pfune"]
+[ext_resource type="Script" path="res://scripts/items/medicine_item.gd" id="1_sacq8"]
+[ext_resource type="PackedScene" path="res://scenes/sparkle_effect.tscn" id="3_effect"]
+
+[resource]
+script = ExtResource("1_sacq8")
+id = "medicine"
+display_name = "Medicine"
+icon = ExtResource("1_pfune")
+use_effect = ExtResource("3_effect")
+health_change = 30
+fun_change = -5
